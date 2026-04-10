@@ -93,12 +93,7 @@ Smart_Helmet/
 4.  **Cancellation:** The user has 10 seconds to press the physical button on the helmet to cancel the alert.
 5.  **Alert:** If not cancelled, the helmet sends a request to the Backend, which then emails all emergency contacts with the user's location.
 
----
 
-## 📸 Screenshots
-*(Add your screenshots here)*
-
----
 
 ## 📜 License
 This project is licensed under the MIT License.
